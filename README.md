@@ -11,7 +11,7 @@ Open the [project backlog](https://github.com/users/GlacierActual/projects/1).
 - Open a task's issue and edit its description to revise the task details.
 - Mark finished work Done and close the corresponding issue.
 
-The original task IDs are retained in issue titles and descriptions. Unreported means no progress status had been reported; it is distinct from Not started.
+Task titles use plain names. Phase is tracked separately in the project. Unreported means no progress status had been reported; it is distinct from Not started.
 
 ## Phases
 
