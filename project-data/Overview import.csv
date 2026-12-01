@@ -1,0 +1,15 @@
+"Edit task details and choose status on Tasks. Completion measures tasks marked Done, with equal weight per task."
+
+"Total tasks","Done","Blocked","Unreported","Completed"
+"64","3","1","57","0.046875"
+
+
+"Phase","Phase name","Tasks","Done","In progress","Blocked","In review","Not started","On hold","Unreported"
+"1","Define scope and requirements","5","2","2","1","0","0","0","0"
+"2","Create accounts and establish the repository","9","1","1","0","0","0","0","7"
+"3","Design taxonomy and metadata","10","0","0","0","0","0","0","10"
+"4","Design layout and navigation","8","0","0","0","0","0","0","8"
+"5","Prepare and migrate content","9","0","0","0","0","0","0","9"
+"6","Implement and manage search","9","0","0","0","0","0","0","9"
+"7","Validate and launch","8","0","0","0","0","0","0","8"
+"8","Maintain and improve","6","0","0","0","0","0","0","6"
