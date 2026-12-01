@@ -1,0 +1,454 @@
+{
+  "importDate": "2026-12-01",
+  "tasks": [
+    {
+      "originalTaskId": "T1.1",
+      "phase": 1,
+      "reportedStatus": "Done",
+      "issueNumber": 1,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/1"
+    },
+    {
+      "originalTaskId": "T1.2",
+      "phase": 1,
+      "reportedStatus": "Done",
+      "issueNumber": 2,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/2"
+    },
+    {
+      "originalTaskId": "T1.3",
+      "phase": 1,
+      "reportedStatus": "In progress",
+      "issueNumber": 3,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/3"
+    },
+    {
+      "originalTaskId": "T1.4",
+      "phase": 1,
+      "reportedStatus": "Blocked",
+      "issueNumber": 4,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/4"
+    },
+    {
+      "originalTaskId": "T1.5",
+      "phase": 1,
+      "reportedStatus": "In progress",
+      "issueNumber": 5,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/5"
+    },
+    {
+      "originalTaskId": "T2.1",
+      "phase": 2,
+      "reportedStatus": "Done",
+      "issueNumber": 6,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/6"
+    },
+    {
+      "originalTaskId": "T2.2",
+      "phase": 2,
+      "reportedStatus": "In progress",
+      "issueNumber": 7,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/7"
+    },
+    {
+      "originalTaskId": "T2.3",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 8,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/8"
+    },
+    {
+      "originalTaskId": "T2.4",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 9,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/9"
+    },
+    {
+      "originalTaskId": "T2.5",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 10,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/10"
+    },
+    {
+      "originalTaskId": "T2.6",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 11,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/11"
+    },
+    {
+      "originalTaskId": "T2.7",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 12,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/12"
+    },
+    {
+      "originalTaskId": "T2.8",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 13,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/13"
+    },
+    {
+      "originalTaskId": "T2.9",
+      "phase": 2,
+      "reportedStatus": "Unreported",
+      "issueNumber": 14,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/14"
+    },
+    {
+      "originalTaskId": "T3.1",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 15,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/15"
+    },
+    {
+      "originalTaskId": "T3.2",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 16,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/16"
+    },
+    {
+      "originalTaskId": "T3.3",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 17,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/17"
+    },
+    {
+      "originalTaskId": "T3.4",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 18,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/18"
+    },
+    {
+      "originalTaskId": "T3.5",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 19,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/19"
+    },
+    {
+      "originalTaskId": "T3.6",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 20,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/20"
+    },
+    {
+      "originalTaskId": "T3.7",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 21,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/21"
+    },
+    {
+      "originalTaskId": "T3.8",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 22,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/22"
+    },
+    {
+      "originalTaskId": "T3.9",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 23,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/23"
+    },
+    {
+      "originalTaskId": "T3.10",
+      "phase": 3,
+      "reportedStatus": "Unreported",
+      "issueNumber": 24,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/24"
+    },
+    {
+      "originalTaskId": "T4.1",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 25,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/25"
+    },
+    {
+      "originalTaskId": "T4.2",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 26,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/26"
+    },
+    {
+      "originalTaskId": "T4.3",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 27,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/27"
+    },
+    {
+      "originalTaskId": "T4.4",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 28,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/28"
+    },
+    {
+      "originalTaskId": "T4.5",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 29,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/29"
+    },
+    {
+      "originalTaskId": "T4.6",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 30,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/30"
+    },
+    {
+      "originalTaskId": "T4.7",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 31,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/31"
+    },
+    {
+      "originalTaskId": "T4.8",
+      "phase": 4,
+      "reportedStatus": "Unreported",
+      "issueNumber": 32,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/32"
+    },
+    {
+      "originalTaskId": "T5.1",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 33,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/33"
+    },
+    {
+      "originalTaskId": "T5.2",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 34,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/34"
+    },
+    {
+      "originalTaskId": "T5.3",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 35,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/35"
+    },
+    {
+      "originalTaskId": "T5.4",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 36,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/36"
+    },
+    {
+      "originalTaskId": "T5.5",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 37,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/37"
+    },
+    {
+      "originalTaskId": "T5.6",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 38,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/38"
+    },
+    {
+      "originalTaskId": "T5.7",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 39,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/39"
+    },
+    {
+      "originalTaskId": "T5.8",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 40,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/40"
+    },
+    {
+      "originalTaskId": "T5.9",
+      "phase": 5,
+      "reportedStatus": "Unreported",
+      "issueNumber": 41,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/41"
+    },
+    {
+      "originalTaskId": "T6.1",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 42,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/42"
+    },
+    {
+      "originalTaskId": "T6.2",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 43,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/43"
+    },
+    {
+      "originalTaskId": "T6.3",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 44,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/44"
+    },
+    {
+      "originalTaskId": "T6.4",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 45,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/45"
+    },
+    {
+      "originalTaskId": "T6.5",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 46,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/46"
+    },
+    {
+      "originalTaskId": "T6.6",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 47,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/47"
+    },
+    {
+      "originalTaskId": "T6.7",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 48,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/48"
+    },
+    {
+      "originalTaskId": "T6.8",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 49,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/49"
+    },
+    {
+      "originalTaskId": "T6.9",
+      "phase": 6,
+      "reportedStatus": "Unreported",
+      "issueNumber": 50,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/50"
+    },
+    {
+      "originalTaskId": "T7.1",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 51,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/51"
+    },
+    {
+      "originalTaskId": "T7.2",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 52,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/52"
+    },
+    {
+      "originalTaskId": "T7.3",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 53,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/53"
+    },
+    {
+      "originalTaskId": "T7.4",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 54,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/54"
+    },
+    {
+      "originalTaskId": "T7.5",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 55,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/55"
+    },
+    {
+      "originalTaskId": "T7.6",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 56,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/56"
+    },
+    {
+      "originalTaskId": "T7.7",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 57,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/57"
+    },
+    {
+      "originalTaskId": "T7.8",
+      "phase": 7,
+      "reportedStatus": "Unreported",
+      "issueNumber": 58,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/58"
+    },
+    {
+      "originalTaskId": "T8.1",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 59,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/59"
+    },
+    {
+      "originalTaskId": "T8.2",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 60,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/60"
+    },
+    {
+      "originalTaskId": "T8.3",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 61,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/61"
+    },
+    {
+      "originalTaskId": "T8.4",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 62,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/62"
+    },
+    {
+      "originalTaskId": "T8.5",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 63,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/63"
+    },
+    {
+      "originalTaskId": "T8.6",
+      "phase": 8,
+      "reportedStatus": "Unreported",
+      "issueNumber": 64,
+      "issueUrl": "https://github.com/GlacierActual/Digital-Asset-Management/issues/64"
+    }
+  ],
+  "projectUrl": "https://github.com/users/GlacierActual/projects/1"
+}
