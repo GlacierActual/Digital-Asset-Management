@@ -2,6 +2,16 @@
 
 An information management portfolio project demonstrating content organization, taxonomy, search, migration, and repository maintenance.
 
+## Browse and search
+
+Open the [Repository Explorer](https://glacieractual.github.io/Digital-Asset-Management/).
+
+Browse live project tasks and repository files, search issue descriptions and supported text file contents, and filter by open/closed state, file type, or folder. Select a result for a preview and a link to GitHub. Use the project board for workflow statuses and editing.
+
+The browser refreshes public GitHub data on load and when you select Refresh. If GitHub is unavailable or rate limited, it keeps a labeled snapshot available. PDF and Office files are searchable by filename; their contents are not indexed. Website source files in docs are excluded from browsing.
+
+The website source is in [docs](docs/). GitHub Pages publishes that folder from the main branch when it changes.
+
 ## Manage the work
 
 Open the [project backlog](https://github.com/users/GlacierActual/projects/1).
