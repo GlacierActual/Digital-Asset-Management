@@ -1,4 +1,4 @@
-flowchart TD
+'''flowchart TD
     A["Repository content"] --> B["Repository management"]
     A --> C["Professional portfolio"]
     A --> D["Personal reference"]
@@ -16,3 +16,4 @@ flowchart TD
     D --> D1["Quotation snippets"]
     D --> D2["Household projects"]
     D --> D3["Vacation information"]
+'''
