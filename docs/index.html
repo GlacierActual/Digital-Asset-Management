@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse, search, and preview the tasks and files in Jeffrey Stallard's Digital Asset Management repository.">
+  <meta name="color-scheme" content="light">
+  <title>Digital Asset Management | Repository Explorer</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./snapshot.js"></script>
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#results">Skip to results</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="./" aria-label="Repository Explorer home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><strong>Digital Asset Management</strong><small>REPOSITORY EXPLORER</small></span></a>
+      <nav aria-label="Repository links"><a href="https://github.com/users/GlacierActual/projects/1" target="_blank" rel="noopener noreferrer">Project board</a><a class="github-link" href="https://github.com/GlacierActual/Digital-Asset-Management" target="_blank" rel="noopener noreferrer">View on GitHub</a></nav>
+    </div>
+  </header>
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <div><div class="eyebrow"><span class="public-mark" aria-hidden="true"></span> PUBLIC REPOSITORY <span class="slash">/</span> GLACIERACTUAL</div><h1 id="page-title">Browse the repository.</h1><p class="intro-copy">Find project tasks, explore files, and see the details without digging through folders.</p></div>
+      <dl class="repo-stats" aria-label="Repository summary"><div><dt>Tasks</dt><dd id="total-tasks">—</dd></div><div><dt>Open</dt><dd id="open-tasks">—</dd></div><div><dt>Files</dt><dd id="total-files">—</dd></div></dl>
+    </section>
+    <section class="search-section" aria-label="Search and data connection">
+      <div class="search-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><label class="sr-only" for="search">Search repository</label><input id="search" type="search" placeholder="Search tasks, file names, or content…" autocomplete="off" spellcheck="false"><kbd aria-hidden="true">/</kbd></div>
+      <div class="connection-row"><p id="connection" role="status">Loading repository…</p><button id="refresh" class="text-button" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6.1 7a7 7 0 0 1 11.6-1L20 9M4 15l2.3 3A7 7 0 0 0 18 17"/></svg>Refresh</button></div>
+    </section>
+    <div class="workspace">
+      <aside class="filters" aria-label="Filter repository items">
+        <div class="filter-top"><h2>Refine results</h2><button id="toggle-filters" class="text-button" type="button" aria-expanded="false" aria-controls="filter-options">Show filters</button><button id="reset" class="text-button" type="button">Reset</button></div>
+        <div id="filter-options">
+        <fieldset id="state-filter"><legend>Task state</legend><label class="filter-option"><span><input type="radio" name="state" value="all" checked> All states</span><span id="state-all-count" class="count">0</span></label><label class="filter-option"><span><input type="radio" name="state" value="open"> Open</span><span id="state-open-count" class="count">0</span></label><label class="filter-option"><span><input type="radio" name="state" value="closed"> Closed</span><span id="state-closed-count" class="count">0</span></label></fieldset>
+        <fieldset><legend>File type</legend><div id="file-types"></div></fieldset>
+        <fieldset><legend>Folder</legend><label class="sr-only" for="folder">Filter by folder</label><select id="folder"><option value="all">All folders</option></select></fieldset>
+        <div class="filter-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 10v6M12 6.5v1"/></svg><p>Task states reflect open and closed issues. Manage workflow statuses on the <a href="https://github.com/users/GlacierActual/projects/1" target="_blank" rel="noopener noreferrer">project board</a>.</p></div>
+        </div>
+      </aside>
+      <section class="collection" aria-label="Repository results">
+        <div class="collection-toolbar"><div class="kind-switch" role="group" aria-label="Choose item type"><button class="kind active" data-kind="all" aria-pressed="true">All items <span id="all-count">0</span></button><button class="kind" data-kind="tasks" aria-pressed="false">Tasks <span id="tasks-count">0</span></button><button class="kind" data-kind="files" aria-pressed="false">Files <span id="files-count">0</span></button></div><div class="sort-control"><label for="sort">Sort by</label><select id="sort"><option value="default">Repository order</option><option value="name">Name A–Z</option><option value="updated">Recently updated</option></select></div></div>
+        <div class="results-heading"><p id="result-count" aria-live="polite"></p><span class="preview-hint">Select an item to preview</span></div>
+        <div id="results" class="results" tabindex="-1"></div>
+        <div id="empty" class="empty-state" hidden><div class="empty-icon" aria-hidden="true">⌕</div><h2>No matching items</h2><p>Try fewer keywords or reset the filters to see the whole repository.</p><button id="empty-reset" class="primary-button">Reset search and filters</button></div>
+        <p id="coverage" class="coverage"></p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><span>Jeffrey M Stallard</span><span>Digital Asset Management <span class="footer-divider">/</span> Public repository browser</span><a href="https://github.com/GlacierActual/Digital-Asset-Management" target="_blank" rel="noopener noreferrer">Source repository</a></footer>
+  <dialog id="preview" aria-labelledby="preview-title"><div class="dialog-heading"><span id="preview-kind" class="eyebrow"></span><button id="close-preview" class="close-button" aria-label="Close preview" type="button">×</button></div><div class="dialog-main"><div id="preview-meta" class="preview-meta"></div><h2 id="preview-title"></h2><p id="preview-path" class="preview-path"></p><div id="preview-body" class="preview-body"></div></div><div class="dialog-footer"><span id="preview-footer-note"></span><div><a id="download-file" class="secondary-button" target="_blank" rel="noopener noreferrer" hidden>Open raw file</a><a id="github-item" class="primary-button" target="_blank" rel="noopener noreferrer">Open on GitHub</a></div></div></dialog>
+</body>
+</html>
