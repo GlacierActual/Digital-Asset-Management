@@ -1,4 +1,5 @@
-'''flowchart TD
+'''mermaid
+flowchart TD
     A["Repository content"] --> B["Repository management"]
     A --> C["Professional portfolio"]
     A --> D["Personal reference"]
