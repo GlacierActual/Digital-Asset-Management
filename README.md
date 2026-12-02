@@ -4,7 +4,7 @@ An information management portfolio project demonstrating content organization, 
 
 ## Browse and search
 
-Open the [Repository Explorer](https://glacieractual.github.io/Digital-Asset-Management/).
+Open the [Repository Explorer](https://jeffstallard.github.io/Digital-Asset-Management/).
 
 Browse live project tasks and repository files, search issue descriptions and supported text file contents, and filter by open/closed state, file type, or folder. Select a result for a preview and a link to GitHub. Use the project board for workflow statuses and editing.
 
@@ -14,7 +14,7 @@ The website source is in [docs](docs/). GitHub Pages publishes that folder from 
 
 ## Manage the work
 
-Open the [project backlog](https://github.com/users/GlacierActual/projects/1).
+Open the [project backlog](https://github.com/users/JeffStallard/projects/1).
 
 - **Tasks** is the table for reviewing work and changing Status and Phase.
 - **Backlog** is the board view of the same tasks. Move a card to change its status.

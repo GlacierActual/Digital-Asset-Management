@@ -1,4 +1,4 @@
-const REPO = {owner:'GlacierActual',name:'Digital-Asset-Management',branch:'main'};
+const REPO = {owner:'JeffStallard',name:'Digital-Asset-Management',branch:'main'};
 const repoUrl = `https://github.com/${REPO.owner}/${REPO.name}`;
 const apiRoot = `https://api.github.com/repos/${REPO.owner}/${REPO.name}`;
 const rawRoot = `https://raw.githubusercontent.com/${REPO.owner}/${REPO.name}/${REPO.branch}/`;
@@ -197,5 +197,5 @@ $('#close-preview').addEventListener('click',()=>$('#preview').close());$('#prev
 $('#preview').addEventListener('click',event=>{if(event.target!==$('#preview'))return;const r=event.target.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)event.target.close();});
 document.addEventListener('keydown',event=>{if(event.key==='/'&&!['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)&&!$('#preview').open){event.preventDefault();$('#search').focus();}});
 let initial=window.REPOSITORY_SNAPSHOT;
-try{const cache=JSON.parse(sessionStorage.getItem('dam-repository-data'));if(cache?.repository?.name===REPO.name&&Array.isArray(cache.files)&&Array.isArray(cache.tasks)&&cache.capturedAt>initial.capturedAt)initial=cache;}catch{}
+try{const cache=JSON.parse(sessionStorage.getItem('dam-repository-data'));if(cache?.repository?.owner===REPO.owner&&cache?.repository?.name===REPO.name&&Array.isArray(cache.files)&&Array.isArray(cache.tasks)&&cache.capturedAt>initial.capturedAt)initial=cache;}catch{}
 applyData(initial);$('#connection').textContent=`Saved repository data · ${dateLabel(initial.capturedAt)}`;refresh();
