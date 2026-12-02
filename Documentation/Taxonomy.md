@@ -1,3 +1,4 @@
+## Taxonomy
 ```mermaid
 flowchart TD
     A["Repository content"] --> B["Repository management"]
