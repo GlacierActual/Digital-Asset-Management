@@ -129,16 +129,30 @@ async function refresh(){
 function safeLink(href){try{const u=new URL(href,repoUrl+'/blob/main/');return /^https?:$/.test(u.protocol)?u.href:'#';}catch{return '#';}}
 function inlineMarkdown(text){return escapeHtml(text).replace(/\[([^\]]+)\]\(([^\s)]+)\)/g,(_,label,url)=>`<a href="${escapeHtml(safeLink(url.replaceAll('&amp;','&')))}" target="_blank" rel="noopener noreferrer">${label}</a>`).replace(/`([^`]+)`/g,'<code>$1</code>').replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');}
 function markdown(text){
- const lines=String(text).split(/\r?\n/);let output='',paragraph=[],list=false,code=null;
+ const lines=String(text).split(/\r?\n/);let output='',paragraph=[],list=false,code=null,language='';
  const flush=()=>{if(paragraph.length){output+=`<p>${inlineMarkdown(paragraph.join(' '))}</p>`;paragraph=[];}if(list){output+='</ul>';list=false;}};
  for(const line of lines){
-  if(/^```/.test(line)){flush();if(code!==null){output+=`<pre><code>${escapeHtml(code.join('\n'))}</code></pre>`;code=null;}else code=[];continue;}
+  if(/^```/.test(line)){flush();if(code!==null){const source=escapeHtml(code.join('\n'));output+=language==='mermaid'?`<figure class="diagram"><div class="diagram-canvas" role="img" aria-label="Mermaid diagram"></div><details class="diagram-source"><summary>Diagram source</summary><pre><code>${source}</code></pre></details></figure>`:`<pre><code>${source}</code></pre>`;code=null;}else{code=[];language=line.slice(3).trim().toLowerCase();}continue;}
   if(code!==null){code.push(line);continue;}
   const heading=line.match(/^(#{1,6})\s+(.+)/);if(heading){flush();const level=Math.min(4,heading[1].length+1);output+=`<h${level}>${inlineMarkdown(heading[2])}</h${level}>`;continue;}
   if(/^\s*[-*]\s+/.test(line)){if(paragraph.length){output+=`<p>${inlineMarkdown(paragraph.join(' '))}</p>`;paragraph=[];}if(!list){output+='<ul>';list=true;}output+=`<li>${inlineMarkdown(line.replace(/^\s*[-*]\s+/,''))}</li>`;continue;}
   if(!line.trim()){flush();continue;}if(list){output+='</ul>';list=false;}paragraph.push(line);
  }
  flush();if(code!==null)output+=`<pre><code>${escapeHtml(code.join('\n'))}</code></pre>`;return output;
+}
+let mermaidLibrary,diagramSequence=0;
+async function renderDiagrams(container){
+ const figures=[...container.querySelectorAll('.diagram')];if(!figures.length)return;
+ try{
+  mermaidLibrary??=import('https://cdn.jsdelivr.net/npm/mermaid@11.12.2/dist/mermaid.esm.min.mjs').then(({default:mermaid})=>{mermaid.initialize({startOnLoad:false,securityLevel:'strict',suppressErrorRendering:true,fontFamily:'Calibri, Segoe UI, Arial, sans-serif',theme:'neutral',flowchart:{htmlLabels:false,useMaxWidth:false}});return mermaid;}).catch(error=>{mermaidLibrary=null;throw error;});
+  const mermaid=await mermaidLibrary;
+  for(const figure of figures){
+   if(!figure.isConnected)return;
+   const canvas=figure.querySelector('.diagram-canvas'),source=figure.querySelector('code').textContent;
+   try{const {svg}=await mermaid.render(`repository-diagram-${++diagramSequence}`,source);if(figure.isConnected){canvas.innerHTML=svg;canvas.classList.add('diagram-fit');const controls=document.createElement('div');controls.className='diagram-controls';const button=document.createElement('button');button.type='button';button.className='secondary-button';button.textContent='Enlarge diagram';button.setAttribute('aria-pressed','false');button.addEventListener('click',()=>{const fit=canvas.classList.toggle('diagram-fit');button.textContent=fit?'Enlarge diagram':'Fit diagram';button.setAttribute('aria-pressed',String(!fit));});controls.append(button);figure.insertBefore(controls,canvas);}}
+   catch{canvas.textContent='This diagram could not be rendered. View its source below or open it on GitHub.';figure.querySelector('details').open=true;}
+  }
+ }catch{for(const figure of figures){figure.querySelector('.diagram-canvas').textContent='Diagram rendering is unavailable. View its source below or open it on GitHub.';figure.querySelector('details').open=true;}}
 }
 function csvPreview(text,separator){
  const rows=parseCsv(text,separator),limit=101,columns=Math.min(12,Math.max(...rows.map(r=>r.length),0));
@@ -168,6 +182,7 @@ async function openPreview(item){
   }else $('#preview-body').innerHTML=`<p class="preview-notice">An in-browser preview is not available for this file. Open it on GitHub or use Open raw file to view or download it.</p>`;
  }
  $('#preview').showModal();$('#preview').scrollTop=0;$('#close-preview').focus();
+ await renderDiagrams($('#preview-body'));
 }
 $('#search').addEventListener('input',event=>{state.query=event.target.value;render();});
 document.querySelectorAll('.kind').forEach(button=>button.addEventListener('click',()=>{state.kind=button.dataset.kind;render();}));
